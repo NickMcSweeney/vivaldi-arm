@@ -2,8 +2,8 @@
 # Contributor: TZ86
 
 pkgname=vivaldi
-_rpmversion=6.6.3271.48-1
-pkgver=6.6.3271.48
+_rpmversion=6.6.3271.50-1
+pkgver=6.6.3271.50
 pkgrel=1
 pkgdesc='An advanced browser made with the power user in mind.'
 url="https://vivaldi.com"
@@ -18,7 +18,7 @@ optdepends=(
 )
 source=("https://downloads.vivaldi.com/stable/vivaldi-stable-${_rpmversion}.x86_64.rpm"
         '0001-add-support-for-user-flags.patch')
-sha512sums=('efef4fe4e74533779335f46a9db5c4dd0b6a95851203a31961b6f1d937236340f1f5d28590665d1efcbd5f7e6204c91c29b0a5991900a6623af9c617243fc172'
+sha512sums=('416c3a3385945641add0a2b6eceb8d9f3bfeed8709bc6fa23f82f39a4975cd6bae1509b390954ec423473bb2c3a5f92d256e7416cd892d97d5ceb499d46f4c9e'
             '334db2056114fdbf07407b1cee24284f019df7a15acd711ed016bab1a1ab211abf3884ed848f3496486e7c78056108ccf1e88547e22b787bc4f548c6785f64d2')
 
 package() {
