@@ -65,15 +65,10 @@ package() {
         ln -s /opt/vivaldi/vivaldi "$binf"
     fi
 
-    # install icons
-    for res in 16 22 24 32 48 64 128 256; do
-        install -Dm644 "$pkgdir/opt/$pkgname/product_logo_${res}.png" \
-            "$pkgdir/usr/share/icons/hicolor/${res}x${res}/apps/$pkgname.png"
-    done
-
-    # install global icon in case hicolor theme gets bypassed
-    install -Dm644 "$pkgdir/opt/$pkgname/product_logo_256.png" \
-        "$pkgdir/usr/share/pixmaps/$pkgname.png"
+    # Vivaldi has different design for each size of icons. Avoid using them.
+    install -d "$pkgdir/usr/share/pixmaps"
+    ln -sf /opt/${pkgname}/resources/${pkgname}/resources/welcomepage-vivaldi.svg "$pkgdir/usr/share/pixmaps/${pkgname}.svg"
+    ln -sf /opt/${pkgname}/product_logo_256.png "$pkgdir/usr/share/pixmaps/${pkgname}.png"
 
     # license
     install -dm755 "$pkgdir/usr/share/licenses/$pkgname"
