@@ -17,13 +17,8 @@ path = [
     "*.timer",
     "*.desktop",
     "*.hook",
+    "0001-add-support-for-user-flags.patch",
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
 
-[[annotations]]
-path = [
-    "0001-add-support-for-user-flags.patch",
-]
-SPDX-FileCopyrightText = "vivaldi contributors"
-SPDX-License-Identifier = "TODO-Choose-a-license"
