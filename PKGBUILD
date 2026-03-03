@@ -43,9 +43,9 @@ optdepends=(
 )
 source=("https://downloads.vivaldi.com/stable/vivaldi-stable-${_rpmversion}.aarch64.rpm"
         '0001-add-support-for-user-flags.patch')
-sha512sums=('0cd9a5a8aafc5a7f398f150d30826b8dc3bda99a7826f1631403340826ea0628cf18423fd1b290a4b6fabf282b00521fcd72d6aa01307fe6363b86ffae150b14'
+sha512sums=('6a3c659e041173dae28513640d7726b32eba11c773c0bb4a39d47c25b20c28b1fb7b6feef97f47d91b7f0c171a14fedde3d163a7986e8f7db8bf7122250b458b'
             'a9bdab0fb0f394af17d1b126bae2d0cdc55e63eaa6eaf36eb994735047d3d7bc5000d75ab930f74b76b283c5addefbd4e4e63c5e4f2908bd53c270e73641c19d')
-
+            
 package() {
     cp --parents -a {opt,usr/bin,usr/share} "$pkgdir"
 
