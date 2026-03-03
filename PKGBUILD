@@ -9,7 +9,7 @@ pkgdesc='An advanced browser made with the power user in mind.'
 url="https://vivaldi.com"
 options=(!strip !zipman)
 license=('custom')
-arch=('x86_64')
+arch=('aarch64')
 provides=('vivaldi-stable')
 depends=(
     'alsa-lib'
